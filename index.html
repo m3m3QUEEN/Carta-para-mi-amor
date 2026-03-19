@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Amor</title>
+    <style>
+        /* IMPORTACIÓN DE FUENTES DESDE GOOGLE FONTS */
+        /* 1. Great Vibes: Cursiva elegante para el título */
+        /* 2. Crimson Text: Serif clásica y muy legible para el cuerpo */
+        @import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Great+Vibes&display=swap');
+
+        body {
+            /* Fondo oscuro imitando una mesa de madera antigua */
+            background-color: #2c2116; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 40px;
+            /* Fuente por defecto (legible) */
+            font-family: 'Crimson Text', serif;
+        }
+
+        .pergamino {
+            /* TEXTURA DE PERGAMINO REALISTA Y ENVEJECIDO */
+            /* Usamos una textura de papel transparente sobre un degradado de color beige oxidado */
+            background-image: url('https://www.transparenttextures.com/patterns/parchment.png'), 
+                              linear-gradient(to bottom right, #f2e3c9, #e0c9a6);
+            background-size: cover;
+            
+            max-width: 650px;
+            padding: 60px 50px;
+            
+            /* SOMBRA PROFUNDA para dar volumen y efecto flotante */
+            box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+            
+            /* Borde sutil desgastado */
+            border: 2px solid #b39c7d;
+            
+            /* BORDES IRREGULARES: El truco para que no parezca un rectángulo perfecto */
+            border-radius: 15px 50px 10px 60px / 50px 10px 60px 15px;
+            
+            position: relative;
+            overflow: hidden; /* Mantiene el efecto de borde irregular */
+        }
+
+        /* EFECTO DE QUEMADO SUTIL EN LOS BORDES INTERNOS */
+        .pergamino::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            box-shadow: inset 0 0 50px rgba(101, 67, 33, 0.5);
+            pointer-events: none; /* Permite hacer clic a través de este efecto */
+            border-radius: inherit;
+        }
+
+        h1 {
+            /* FUENTE CURSIVA ELEGANTE (del ejemplo anterior) */
+            font-family: 'Great Vibes', cursive;
+            color: #5d4037; /* Marrón oscuro antiguo */
+            text-align: center;
+            font-size: 3.5em; /* Grande y llamativo */
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-weight: normal; /* Las cursivas no suelen necesitar negrita */
+            text-shadow: 1px 1px 2px rgba(255,255,255,0.5); /* Pequeño relieve */
+            letter-spacing: 1px;
+        }
+
+        p {
+            /* FUENTE LEGIBLE Y CLÁSICA */
+            font-family: 'Crimson Text', serif;
+            line-height: 1.8; /* Espaciado cómodo para leer */
+            color: #3e2723; /* Marrón muy oscuro, casi negro sepia */
+            text-align: justify; /* Alineación justificada como en los libros antiguos */
+            margin-bottom: 25px;
+            font-size: 1.3em; /* Tamaño generoso para legibilidad */
+            font-weight: 400;
+        }
+
+        /* Estilo para la firma final */
+        .firma {
+            font-family: 'Crimson Text', serif;
+            font-weight: 600;
+            font-style: italic;
+            font-size: 1.4em;
+            color: #6d4c41;
+            display: block;
+            text-align: right; /* Alineado a la derecha */
+            margin-top: 50px;
+            padding-right: 20px;
+        }
+
+        /* Corazón decorativo final */
+        .corazon {
+            color: #a52a2a; /* Rojo óxido apagado (envejecido) */
+            text-align: center;
+            font-size: 28px;
+            margin-top: 30px;
+            opacity: 0.8;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="pergamino">
+        
+        <h1>Feliz día del hombre mi amor</h1>
+
+        <p>Si tuviera que agradecerle algo a la vida, sería haberme cruzado contigo… porque desde ese momento en el que te conocí, mi camino tomó un rumbo completamente distinto, uno mucho más bonito, más lleno de sentido, como si todo hubiera cambiado desde que Dios te puso en mi vida.</p>
+
+        <p>Siento que no existen suficientes formas, ni siquiera las diez mil maneras tradicionales, para expresarte lo mucho que te amo… porque tu existencia es única, tan especial e irrepetible, que mereces mucho más que las mismas palabras de siempre.</p>
+
+        <p>Admiro profundamente la paciencia y forma en que me cuidas y me preparas para el mundo, con ese amor que busca protegerme y esa resiliencia que apuesta por verme crecer. Me das el escudo para resguardarme de lo que venga, pero también me enseñas a empuñar la espada para enfrentar la vida, y me recuerdas hacerlo siempre con la empatía y el amor del corazón, guiada por la sabiduría de la mente.</p>
+
+        <p>Uno de mis momentos más especiales es verte y sentir esa tranquilidad cuando duermes… es como si en ese instante dejaras al descubierto tu lado más vulnerable, ese que solo el silencio y ahora yo tenemos el privilegio de conocer, y que me hace sentir profundamente unida a ti. En esos momentos todo se vuelve tan sereno, tan puro, que siento que el tiempo se detiene solo para dejarme amarte en silencio… cuidando ese instante como uno de los más valiosos que guardo en el corazón.</p>
+
+        <span class="firma">Con todo mi amor, por siempre.</span>
+        
+        <div class="corazon">❤</div>
+    </div>
+
+</body>
+</html>
